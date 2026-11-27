@@ -34,7 +34,7 @@ On October 17, 2026, at 9:53 a.m., the media reported that lawyer and former pro
 
 On that channel, “La Playita” (“the little beach”) is how death is talked about. The hashtag #OnFire is its signature. And the channel mirrors one of the most active X accounts in the attacks on prosecutors, judges and journalists in Guatemala: @&#95;&#95;vadergt.
 
-This piece reconstructs what that account, and the network it belongs to, did during the first 34 hours after the crime. It is not a story about the murder. It is about a question that can rarely be answered with data: **how does a network of accounts showing signs of coordination move when something serious happens?**
+This piece reconstructs what that account, and the network it belongs to, did during the first 34 hours after the crime. It is not a story about the murder. It is about a question that can rarely be answered with data: **how does a network of accounts showing signs of posting in a coordinated, systematic way move when something serious happens in the country, to try to establish a narrative?**
 
 ## The network and its ecosystem
 
@@ -49,17 +49,13 @@ On X, those campaigns are not run by the FCT alone. Harald Waxenecker's analysis
 - lawyer Omar Barrios Osorio (@cedeguate), linked to the FCT and a private complainant in the case against former prosecutor Virginia Laparra. The U.S. added him to the Engel List in 2023 for intimidating an anti-corruption prosecutor;
 - a group of anonymous accounts known as **“La Bendición”** (“The Blessing”), including @&#95;&#95;vadergt, @eriol&#95;gt, @crticaconstru20 and @mipais100, which acts alongside public figures such as Méndez Ruiz, Falla and Barrios Osorio.
 
-For this piece, 15 of those accounts were taken as the **core**. Any account that retweeted the core at least once is called an **amplifier**. A retweet shows affinity, not membership: retweeting someone does not make anyone part of a network. None of this proves that the accounts answer to the CIACS or to a central command. What it does show is how they act, and what they push, within the same ecosystem as the FCT.
+For this piece, 15 of those accounts were taken as the **core**. Any account that retweeted the core at least once is called an **amplifier**. This piece shows how these accounts act, and what they push, within the same ecosystem as the FCT.
 
 ## The data
 
 From the morning of October 17, every half hour, posts mentioning Foppa were downloaded through X's official API. In the first {num(c.horas, 0)} hours, until 8 p.m. on October 18, **{miles(c.textos)} posts from {miles(c.cuentas)} accounts** were collected.
 
 The full export of the Telegram channel was also used: {miles(ph.telegram.mensajes_total)} messages since April 2021.
-
-This data does not look like survey data, and that matters for reading what follows. Sociologist Matthew Salganik explains it in *Bit by Bit* (2018): digital platforms were not designed for research but for the business of the companies that run them. They decide what gets stored and the rules for extracting it. So the tools have to be adapted to what the platform allows. One example: X's API does not return the time of the original tweet with each retweet, but that time can be recovered from the tweet's ID number.
-
-Nor is it a sample in the survey sense, drawn at random to represent a population. The idea here is different: capture as much as possible of what circulates. The sample represents what X lets us see of the conversation, with the platform's own biases: who uses X in Guatemala, what its algorithm shows and what its API returns. That is why this piece makes no claims about “what Guatemalans think.” It compares groups of accounts observed the same way, within the same data.
 
 During those hours, the network posted {miles(c.red_textos)} of the collected posts. {c.red_nucleo_activas} core accounts and {c.red_amplificadoras_activas} amplifiers took part.
 
@@ -93,13 +89,13 @@ These are some of the core accounts' posts during those hours, translated from S
 
 In one afternoon, the network went through four different frames: the government failed to protect him, the arrests are fake, it was a state crime, and Foppa was a criminal. They all point the same way: **all the blame lies with the government**.
 
-Criticizing the government over security is legitimate, and several of those criticisms turned out to be true: Foppa had a state security detail, and the police planted the weapon on the first detainees. What sets the network apart is not that it criticizes, but how. It picks only the frames that point one way, drops those that call for investigating others, and in some cases pairs them with unsupported claims, such as Foppa being a criminal. The effect is to deflect the question that dominated the conversation: who ordered the crime.
+Criticizing the government over security is legitimate, and several of those criticisms turned out to be true: Foppa had a state security detail, and the police planted the weapon on the first detainees. What sets the network apart is not that it criticizes, but how. It picks only the frames that point one way, drops those that call for investigating others, and in some cases pairs them with unsupported claims, such as Foppa being a criminal. The effect is to deflect the question that dominated the organic conversation: who ordered the crime.
 
 ## It did not invent the narratives: it picked them
 
 A language model classified each post into one of eight narratives, defined from a reading of the conversation. The first finding is that **the network originated none of them**. In all eight, some account outside the network posted it first, between 8 minutes and three hours earlier. Partly that is because the rest of the conversation is much larger, but even so the network was never first.
 
-What the network did was choose. The chart compares how much weight each narrative carries in the network and in the rest of the conversation over those 34 hours. A value of 2 means it appears twice as often in the network.
+What this network of accounts did was choose: of the eight narratives, it amplified some and set others aside. The chart compares how much weight each of the eight carries in the network and in the rest of the conversation over those 34 hours. A value of 2 means it appears twice as often in the network; a value below 1 means the network talked about it less than the rest.
 
 <GraficaIntervalos idioma="en"
   filas={[...ph.composicion].sort((a, b) => b.razon - a.razon).map((n) => ({
@@ -143,7 +139,31 @@ Ricardo Méndez Ruiz posted little, but with a clear line, and he took it to ano
 
 These are two moves at once. First, he denies the reading that dominated the organic conversation: that Foppa was silenced for what he exposed. Then he steers the conversation toward insecurity and the power of gangs, and with that moves it away from the question of who ordered the crime. On TikTok, that message reached three times as many people as on X. That is no accident: in 2023, the EU observation mission singled out TikTok as the most powerful digital campaign tool in Guatemala, because its content migrated to the other platforms. In the comments that were collected, most pushed back: they insisted it was a political crime or demanded explanations.
 
-## What was not found
+## The mirror on Telegram
+
+Vader's Telegram channel links to 17 X accounts using variants of the same name, such as @lordvadertg, @lord&#95;vadertg, @&#95;&#95;dvader, @&#95;&#95;vadergt and @vadergt&#95;&#95;. @&#95;&#95;dvader is the one that appears in the examples in Waxenecker's report. It suggests the account has changed its name or account over time, which is common when X suspends accounts.
+
+Between October 17 and November 1, **{ph.telegram.pares_x_tg} of the {ph.telegram.vader_propios} own posts by @&#95;&#95;vadergt** collected on X also appear on the channel, with the same text. In almost every case, X comes first and Telegram follows 20 to 55 seconds later. The channel works as an archive and loudspeaker for the X account, not as the place where the messages are prepared. It is the same cross-posting pattern the EU observation mission described in 2023: interconnected accounts publishing the same content on several platforms to reach more people.
+
+## After the first hours
+
+Downloads continued until November 5. In total, {miles(d.cifras.textos)} posts were collected; {miles(d.cifras.textos_red)} are from the network, with {d.cifras.amplificadoras} amplifiers taking part. With more time, two things appear that cannot be seen in the first hours.
+
+- **The network persists.** The general conversation faded within a few days, but the network declined more slowly. From October 17 to 19 it made up 4.9% of the own posts collected; from October 25 to 31, 8.0%. When general attention moves on, the network stays.
+- **The agenda shifts.** In the first hours, the “double standards” of those outraged over Foppa but not over other deaths weighed about the same in the network as in the rest. Over the full two weeks it weighed 1.7 times more. The narrative that the government had Foppa killed held at 2.6 times.
+
+The rest holds. Two accounts, @&#95;&#95;vadergt and @eriol&#95;gt, received {d.cifras.rt_al_nucleo_top2} of the {d.cifras.rt_al_nucleo} retweets amplifiers gave the core. The network was not faster than the rest, there were no copies, and it did not trigger more posts than a group of randomly chosen ordinary accounts ({num(hTodasCompleto.a, 2)} versus {num(hTodasCompleto.placebo_med, 2)}). The details of these tests are in [Methodology and scope](#methodology-scope).
+
+<details class="desplegable" id="methodology-scope">
+<summary><h2>Methodology and scope</h2></summary>
+
+### Methodology
+
+This data does not look like survey data, and that matters for reading what follows. Sociologist Matthew Salganik explains it in *Bit by Bit* (2018): digital platforms were not designed for research but for the business of the companies that run them. They decide what gets stored and the rules for extracting it. So the tools have to be adapted to what the platform allows. One example: X's API does not return the time of the original tweet with each retweet, but that time can be recovered from the tweet's ID number.
+
+Nor is it a sample in the survey sense, drawn at random to represent a population. The idea here is different: capture as much as possible of what circulates. The sample represents what X lets us see of the conversation, with the platform's own biases: who uses X in Guatemala, what its algorithm shows and what its API returns. That is why this piece makes no claims about “what Guatemalans think.” It compares groups of accounts observed the same way, within the same data.
+
+### Scope
 
 Coordinated operations tend to leave traces: they retweet very fast, act at the same time and repeat the same texts. In these 34 hours, the network did not clearly leave them.
 
@@ -162,26 +182,11 @@ Coordinated operations tend to leave traces: they retweet very fast, act at the 
   etiquetaAria="Only in the narrative that the government had Foppa killed does the network beat almost all random groups, with a very wide margin"
   pie="Posts from the rest triggered, on average, by each network post (bivariate Hawkes process, own posts, first 34 hours). Lines are 95% intervals. The gray band runs from zero to the 90th percentile of 30 groups of randomly chosen accounts; the tick is their median. Lines that reach the edge continue beyond it." />
 
-Across all narratives, the network does not trigger more than a group of ordinary accounts. There is one weak exception: in the narrative that the government had Foppa killed, the network triggered more than {Math.round(100 - hN2.pct_placebo_mayor)}% of the random groups. But the margin is huge and it is one of six tests, so it may be chance.
+Across all narratives, the network does not trigger more than a group of ordinary accounts. There is one exception: in the narrative that the government had Foppa killed, the network triggered more than {Math.round(100 - hN2.pct_placebo_mayor)}% of the random groups.
 
 That these traces do not appear does not rule out coordination. A network can coordinate through other channels, such as messaging groups, and look organic on X. Or it can work more like an affinity community, sharing enemies and vocabulary, than like an operation on a schedule.
 
-## The mirror on Telegram
-
-Vader's Telegram channel links to 17 X accounts using variants of the same name, such as @lordvadertg, @lord&#95;vadertg, @&#95;&#95;dvader, @&#95;&#95;vadergt and @vadergt&#95;&#95;. @&#95;&#95;dvader is the one that appears in the examples in Waxenecker's report. It suggests the account has changed its name or account over time, which is common when X suspends accounts.
-
-Between October 17 and November 1, **{ph.telegram.pares_x_tg} of the {ph.telegram.vader_propios} own posts by @&#95;&#95;vadergt** collected on X also appear on the channel, with the same text. In almost every case, X comes first and Telegram follows 20 to 55 seconds later. The channel works as an archive and loudspeaker for the X account, not as the place where the messages are prepared. It is the same cross-posting pattern the EU observation mission described in 2023: interconnected accounts publishing the same content on several platforms to reach more people.
-
-## After the first hours
-
-Downloads continued until November 5. In total, {miles(d.cifras.textos)} posts were collected; {miles(d.cifras.textos_red)} are from the network, with {d.cifras.amplificadoras} amplifiers taking part. With more time, two things appear that cannot be seen in the first hours.
-
-- **The network persists.** The general conversation faded within a few days, but the network declined more slowly. From October 17 to 19 it made up 4.9% of the own posts collected; from October 25 to 31, 8.0%. When general attention moves on, the network stays.
-- **The agenda shifts.** In the first hours, the “double standards” of those outraged over Foppa but not over other deaths weighed about the same in the network as in the rest. Over the full two weeks it weighed 1.7 times more. The narrative that the government had Foppa killed held at 2.6 times.
-
-The rest holds. Two accounts, @&#95;&#95;vadergt and @eriol&#95;gt, received {d.cifras.rt_al_nucleo_top2} of the {d.cifras.rt_al_nucleo} retweets amplifiers gave the core. The network was not faster than the rest, there were no copies, and it did not trigger more posts than a group of randomly chosen ordinary accounts ({num(hTodasCompleto.a, 2)} versus {num(hTodasCompleto.placebo_med, 2)}).
-
-## What we cannot see
+The data also has limits:
 
 - **It is not the whole conversation.** X returned part of the posts. With partial data, synchrony and contagion are underestimated. That is why everything is compared between groups measured the same way.
 - **Retweets were captured in short windows.** Each download brought the retweets from the preceding minutes. They work for measuring speed, because the original tweet's time is recovered from its ID, but not for following a full cascade.
@@ -191,6 +196,8 @@ The rest holds. Two accounts, @&#95;&#95;vadergt and @eriol&#95;gt, received {d.
 - **Telegram times** were recalculated, because the export labels the computer's time with a tag that fails during daylight saving time.
 - **The channel's photos and videos** were not reviewed.
 - **From TikTok, only** Méndez Ruiz's post and the collected comments were used. View counts are those the platform showed at download time: they are a minimum.
+
+</details>
 
 ## Sources
 

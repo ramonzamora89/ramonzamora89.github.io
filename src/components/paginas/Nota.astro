@@ -57,5 +57,22 @@ const formato = new Intl.DateTimeFormat(idioma === 'es' ? 'es-GT' : 'en-US', {
   .prosa :global(th) { text-align: left; font-weight: 700; border-bottom: 2px solid var(--fg); padding: var(--e1) var(--e2); vertical-align: bottom; }
   .prosa :global(td) { border-bottom: var(--borde-fino) solid var(--linea); padding: var(--e1) var(--e2); }
   .prosa :global(td:nth-child(n+3)), .prosa :global(th:nth-child(n+3)) { text-align: right; font-variant-numeric: tabular-nums; }
+  .prosa :global(.desplegable) {
+    margin-top: var(--e5);
+    border-top: var(--borde-fino) solid var(--linea);
+    border-bottom: var(--borde-fino) solid var(--linea);
+  }
+  .prosa :global(.desplegable > summary) {
+    display: flex; justify-content: space-between; align-items: baseline; gap: var(--e3);
+    padding: var(--e3) 0; cursor: pointer; list-style: none;
+  }
+  .prosa :global(.desplegable > summary::-webkit-details-marker) { display: none; }
+  .prosa :global(.desplegable > summary h2) { margin: 0; }
+  .prosa :global(.desplegable > summary::after) {
+    content: '+'; font-family: var(--sans); font-size: var(--h3); line-height: 1; color: var(--acento-texto);
+  }
+  .prosa :global(.desplegable[open] > summary::after) { content: '−'; }
+  .prosa :global(.desplegable > h3:first-of-type) { margin-top: var(--e2); }
+  .prosa :global(.desplegable[open]) { padding-bottom: var(--e3); }
   .prosa :global(hr) { border: 0; border-top: var(--borde-fino) solid var(--linea); margin: var(--e5) 0; }
 </style>

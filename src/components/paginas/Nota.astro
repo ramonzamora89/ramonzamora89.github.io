@@ -19,6 +19,8 @@ const formato = new Intl.DateTimeFormat(idioma === 'es' ? 'es-GT' : 'en-US', {
   idioma={idioma}
   titulo={`${nota.data.titulo} — Ramón Zamora`}
   descripcion={nota.data.resumen ?? nota.data.titulo}
+  imagen={nota.data.imagen}
+  tipo="article"
   alterna={`${ruta('notas', idioma === 'en' ? 'es' : 'en')}${nota.data.par ? `${nota.data.par}/` : ''}`}
 >
   <article class="banda">

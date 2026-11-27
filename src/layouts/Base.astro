@@ -12,9 +12,13 @@ interface Props {
   /** Ruta equivalente en el otro idioma. Si no se pasa, se deduce del mapa. */
   alterna?: string;
   claseMain?: string;
+  /** Imagen para redes (1200×630), ruta desde public/. Sin ella se usa /img/og.png. */
+  imagen?: string;
+  /** og:type: "website" por defecto, "article" en las notas. */
+  tipo?: 'website' | 'article';
 }
 
-const { idioma, titulo, descripcion, alterna, claseMain = '' } = Astro.props;
+const { idioma, titulo, descripcion, alterna, claseMain = '', imagen, tipo = 'website' } = Astro.props;
 const ui = t(idioma);
 const otro: Idioma = idioma === 'en' ? 'es' : 'en';
 
@@ -22,7 +26,7 @@ const ruta = Astro.url.pathname;
 const canonical = new URL(ruta, Astro.site).href;
 const hrefAlterna = alterna ?? rutaAlterna(ruta, otro);
 const urlAlterna = new URL(hrefAlterna, Astro.site).href;
-const ogImagen = new URL('/img/og.png', Astro.site).href;
+const ogImagen = new URL(imagen ?? '/img/og.png', Astro.site).href;
 ---
 <!doctype html>
 <html lang={idioma} class="sin-js">
@@ -37,13 +41,16 @@ const ogImagen = new URL('/img/og.png', Astro.site).href;
     <link rel="alternate" hreflang={otro} href={urlAlterna} />
     <link rel="alternate" hreflang="x-default" href={idioma === 'en' ? canonical : urlAlterna} />
 
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={tipo} />
     <meta property="og:title" content={titulo} />
     <meta property="og:description" content={descripcion} />
     <meta property="og:url" content={canonical} />
     <meta property="og:image" content={ogImagen} />
     <meta property="og:locale" content={idioma === 'en' ? 'en_US' : 'es_GT'} />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImagen} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
 
     <meta name="author" content={perfil.nombreCompleto} />
     <meta name="theme-color" content="#fcfcf7" />

@@ -13,6 +13,8 @@ const notas = defineCollection({
     origen: z.string().optional(),
     /** Slug de la misma nota en el otro idioma, si existe. */
     par: z.string().optional(),
+    /** Imagen para redes (1200×630) desde public/. La genera scripts/og-nota.mjs. */
+    imagen: z.string().optional(),
   }),
 });
 

@@ -4,7 +4,7 @@
     {
       "id": "caima",
       "organizacion": "Central American Independent Media Archive (CAIMA) · Kronika",
-      "cargo": "Curador y cofundador de el_Archivo",
+      "cargo": "Curador y cofundador, el_Archivo",
       "periodo": "2023–presente",
       "tramos": [
         [
@@ -26,7 +26,7 @@
     {
       "id": "labetnografico",
       "organizacion": "LabEtnográfico",
-      "cargo": "Cofundador / Consultor",
+      "cargo": "Cofundador y gestor de portafolio",
       "periodo": "2018–presente",
       "tramos": [
         [
@@ -36,7 +36,8 @@
       ],
       "puntos": [
         "Cofundó con sus socios una consultora enfocada en investigación cualitativa, comunicación estratégica, innovación, diseño de experiencias y estrategia organizacional.",
-        "Ha trabajado con organizaciones como BID Invest, BAM, Radio Selva y Prensa Comunitaria.",
+        "Desde 2024 gestiona el portafolio de proyectos de la consultora: cuatro proyectos en 2024–2025 y seis en curso en 2026, con un equipo de 10 personas.",
+        "Ha trabajado con agencias de cooperación internacional, instituciones financieras, bancos multilaterales de desarrollo, agencias de comunicación, organizaciones de conservación y medios independientes.",
         "Diseña investigaciones, talleres, sprints, modelos de sostenibilidad, estrategias de audiencia y procesos de transformación organizacional.",
         "Ha asesorado proyectos relacionados con liderazgo, cultura organizacional, seguridad psicológica, estructuras organizacionales y desempeño.",
         "Ha acompañado a medios independientes en el rediseño de modelos de sostenibilidad, desarrollo de productos y mapeo de oportunidades de audiencia y financiamiento."
@@ -45,8 +46,8 @@
     },
     {
       "id": "popcouncil",
-      "organizacion": "Population Council / Abriendo Oportunidades",
-      "cargo": "Consultor / Program Manager",
+      "organizacion": "Population Council",
+      "cargo": "Consultor",
       "periodo": "2018–2019; 2025–presente",
       "tramos": [
         [
@@ -60,10 +61,10 @@
       ],
       "pieza": "makerbox",
       "puntos": [
-        "Diseñó y coordinó actividades de alfabetización digital, STEAM y participación para niñas y jóvenes indígenas.",
+        "Con Abriendo Oportunidades (2018–2019), diseñó y coordinó actividades de alfabetización digital, STEAM y participación para niñas y jóvenes indígenas.",
         "Organizó talleres en Sololá y actividades vinculadas a Makerfaire y aprendizaje práctico.",
         "Desarrolló una comunidad de práctica mediante sitio web y canal de WhatsApp para docentes y estudiantes.",
-        "Ha apoyado procesos de recopilación de datos y análisis para informar políticas públicas relacionadas con desarrollo económico, adopción tecnológica e innovación.",
+        "Desde 2025 apoya procesos de recopilación de datos y análisis para informar políticas públicas relacionadas con desarrollo económico, adopción tecnológica e innovación.",
         "Ha trabajado en colaboración con actores gubernamentales y organizaciones de desarrollo."
       ],
       "corto": "Population Council"
@@ -72,7 +73,7 @@
       "id": "uvg",
       "organizacion": "Universidad del Valle de Guatemala",
       "corto": "UVG",
-      "cargo": "Docente · Coordinador del Laboratorio de Innovación Social",
+      "cargo": "Docente · Coordinador del Laboratorio de Innovación Social (2020–2023)",
       "periodo": "2017–2024",
       "tramos": [
         [
@@ -92,7 +93,7 @@
     {
       "id": "elperiodico",
       "organizacion": "elPeriódico de Guatemala",
-      "cargo": "Product Manager",
+      "cargo": "Product Manager · Director ejecutivo interino",
       "periodo": "2016–2023",
       "tramos": [
         [
@@ -102,6 +103,7 @@
       ],
       "pieza": "elperiodico",
       "puntos": [
+        "Product Manager de 2016 a 2022; desde agosto de 2022 hasta el cierre del periódico en 2023, fue director ejecutivo interino.",
         "Lideró la transformación digital del medio y el desarrollo de nuevos productos periodísticos y comerciales.",
         "Lanzó el modelo de suscripción digital, newsletters y aplicaciones móviles.",
         "Coordinó equipos de redacción, IT, ventas, finanzas, marketing y suscripciones.",

@@ -1,0 +1,126 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import datos from '../../data/comunicacion.json';
+import proyectos from '../../data/proyectos.json';
+import { type Idioma, ruta, t } from '../../i18n';
+
+interface Props { idioma: Idioma; }
+const { idioma } = Astro.props;
+const ui = t(idioma);
+const { discursos, trabajo, columnas } = datos;
+
+const notas = await getCollection('notas');
+// Un id mal escrito detiene el build: mejor eso que una lista con huecos.
+const escritos = columnas.ids[idioma].map((id) => {
+  const nota = notas.find((n) => n.id === id);
+  if (!nota) throw new Error(`comunicacion.json: no existe la nota «${id}»`);
+  return nota;
+});
+const hrefPieza = (id: string) =>
+  `${ruta('trabajo', idioma)}${proyectos.find((p) => p.id === id)!.slug[idioma]}/`;
+---
+<Base
+  idioma={idioma}
+  titulo={`${datos.titulo[idioma]} · Ramón Zamora`}
+  descripcion={datos.entradilla[idioma]}
+  alterna={ruta('comunicacion', idioma === 'en' ? 'es' : 'en')}
+>
+  <section class="banda">
+    <div class="envoltura">
+      <h1 class="com__titular">{datos.titulo[idioma]}</h1>
+      <p class="grande lectura com__entradilla">{datos.entradilla[idioma]}</p>
+    </div>
+  </section>
+
+  <section class="banda" data-theme="crema" aria-labelledby="com-discursos">
+    <div class="envoltura">
+      <h2 id="com-discursos">{discursos.titulo[idioma]}</h2>
+      <p class="lectura com__nota">{discursos.nota[idioma]}</p>
+
+      {discursos.lista.map((d) => (
+        <article class="discurso">
+          <div>
+            <p class="micro discurso__fecha">{d.fecha[idioma]}</p>
+            <h3 class="discurso__titulo">{d.titulo[idioma]}</h3>
+            <p class="discurso__ocasion">{d.ocasion[idioma]}</p>
+            <p class="discurso__encargo">{d.encargo[idioma]}</p>
+            <p><a href={d.enlace.href} target="_blank" rel="noopener">{d.enlace.etiqueta[idioma]}</a></p>
+          </div>
+          <blockquote class="discurso__extracto">
+            {d.extracto[idioma].map((p) => <p>{p}</p>)}
+          </blockquote>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="banda" aria-labelledby="com-trabajo">
+    <div class="envoltura">
+      <h2 id="com-trabajo">{trabajo.titulo[idioma]}</h2>
+      <dl class="com__lista">
+        {trabajo.lista.map((x) => (
+          <div>
+            <dt>{x.pieza ? <a href={hrefPieza(x.pieza)}>{x.titulo[idioma]}</a> : x.titulo[idioma]}</dt>
+            <dd>
+              {x.texto[idioma]}
+              {x.documento && <><br /><a href={x.documento.href[idioma]}>{x.documento.etiqueta[idioma]}</a></>}
+            </dd>
+          </div>
+        ))}
+      </dl>
+
+      <h2 class="com__columnas">{columnas.titulo[idioma]}</h2>
+      <ul class="com__escritos">
+        {escritos.map((n) => (
+          <li>
+            <a href={`${ruta('notas', n.data.idioma)}${n.id.replace(/^(es|en)\//, '')}/`} hreflang={n.data.idioma} lang={n.data.idioma}>{n.data.titulo}</a>
+            <span class="tenue"> {n.data.fecha.getUTCFullYear()}{n.data.idioma !== idioma && ` · ${ui.escritoEnOtroIdioma}`}</span>
+          </li>
+        ))}
+      </ul>
+      <p><a class="boton" href={ruta('notas', idioma)}>{columnas.todas[idioma]}</a></p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .com__titular { font-size: var(--h1); font-weight: 700; letter-spacing: -0.03em; margin-bottom: var(--e4); }
+  .com__entradilla, .com__nota { color: var(--gris); }
+
+  .discurso {
+    display: grid;
+    gap: var(--e3);
+    padding-top: var(--e4);
+    margin-top: var(--e4);
+    border-top: var(--borde-fino) solid var(--linea);
+  }
+  .discurso__fecha { color: var(--acento-texto); margin: 0 0 var(--e1); }
+  .discurso__titulo { font-size: var(--h3); margin: 0 0 var(--e2); }
+  .discurso__ocasion { font-weight: 600; margin: 0 0 var(--e2); }
+  .discurso__encargo { color: var(--gris); }
+  .discurso__extracto {
+    margin: 0;
+    padding-left: var(--e3);
+    border-left: 3px solid var(--acento);
+    font-family: var(--serif);
+    font-size: var(--texto-grande);
+  }
+  .discurso__extracto p { margin: 0 0 var(--e3); }
+  .discurso__extracto p:last-child { margin-bottom: 0; }
+
+  .com__lista { margin: var(--e4) 0 0; }
+  .com__lista > div { padding: var(--e3) 0; border-top: var(--borde-fino) solid var(--linea); }
+  .com__lista dt { font-weight: 700; margin-bottom: var(--e1); }
+  .com__lista dd { margin: 0; color: var(--gris); max-width: var(--ancho-lectura); }
+
+  .com__columnas { margin-top: var(--e5); }
+  .com__escritos { list-style: none; margin: 0 0 var(--e4); padding: 0; max-width: var(--ancho-lectura); }
+  .com__escritos li { padding: var(--e2) 0; }
+
+  @media (min-width: 55rem) {
+    .discurso { grid-template-columns: 1fr 1.2fr; gap: var(--e5); }
+    .com__lista > div { display: grid; grid-template-columns: 1fr 2fr; gap: var(--e4); }
+    .com__lista dt { margin: 0; }
+  }
+</style>

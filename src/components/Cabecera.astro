@@ -16,6 +16,7 @@ const hayNotas = (await getCollection('notas')).length > 0;
 const enlaces = [
   { href: ruta('cv', idioma), texto: ui.navCv },
   { href: ruta('trabajo', idioma), texto: ui.navTrabajo },
+  { href: ruta('comunicacion', idioma), texto: ui.navComunicacion },
   ...(hayNotas ? [{ href: ruta('notas', idioma), texto: ui.navNotas }] : []),
   { href: ruta('sobre', idioma), texto: ui.navSobre },
 ];

@@ -1,0 +1,112 @@
+{
+  "titulo": { "es": "Comunicación estratégica", "en": "Strategic Communications" },
+  "entradilla": {
+    "es": "Desde hace más de diez años ayudo a líderes, medios y organizaciones a decir con claridad lo que defienden, sobre todo bajo presión. Combino estrategia de mensajes, escritura con la voz de otras personas y la investigación que hace falta para saber en qué conversaciones entrar, cuáles moldear y de cuáles mantenerse al margen.",
+    "en": "For more than a decade I have helped leaders, newsrooms and organizations say clearly what they stand for, especially under pressure. I combine message strategy, writing in other people's voices and the research needed to know which conversations to join, which to shape and which to stay out of."
+  },
+  "discursos": {
+    "titulo": { "es": "Discursos", "en": "Speeches" },
+    "nota": {
+      "es": "Los escribí para el periodista José Rubén Zamora, fundador de elPeriódico y mi papá.",
+      "en": "I wrote these for journalist José Rubén Zamora, founder of elPeriódico and my father. Both were delivered in Spanish; the excerpts below are translated."
+    },
+    "lista": [
+      {
+        "titulo": { "es": "La paz no se hereda, se conquista y se defiende", "en": "Peace is not inherited. It is won, and defended" },
+        "ocasion": { "es": "Cambio de la Rosa de la Paz, Palacio Nacional de la Cultura, Guatemala", "en": "Changing of the Rose of Peace, National Palace of Culture, Guatemala" },
+        "fecha": { "es": "30 de noviembre de 2026", "en": "November 30, 2026" },
+        "encargo": {
+          "es": "Un acto solemne de gobierno, en el Día del Periodista y a las puertas de los treinta años de los Acuerdos de Paz. El discurso parte de una historia de familia de 1977 y la convierte en la pregunta que sostiene todo el texto: ¿cómo te atreviste a dejarlo solo?",
+          "en": "A solemn state ceremony, on Guatemala's Journalists' Day and on the eve of thirty years since the Peace Accords. The speech starts from a family story from 1977 and turns it into the question that holds the whole text together: how could you leave him there alone?"
+        },
+        "extracto": {
+          "es": [
+            "Porque el periodismo independiente también consiste en regresar por quienes han quedado atrás.",
+            "Mi mamita me enseñó que la dignidad humana está por encima del miedo. El periodismo me enseñó que la libertad solo existe cuando estamos dispuestos a ejercerla.",
+            "Porque la paz no se hereda. La paz se conquista, se ejerce y se defiende. Veinticuatro horas al día. Todos los días."
+          ],
+          "en": [
+            "Because independent journalism is also about going back for those who were left behind.",
+            "My mamita taught me that human dignity stands above fear. Journalism taught me that freedom only exists when we are willing to exercise it.",
+            "Because peace is not inherited. Peace is won, exercised and defended. Twenty-four hours a day. Every day."
+          ]
+        },
+        "enlace": {
+          "href": "https://agn.gt/gobierno-reconoce-a-jose-ruben-zamora-como-mensajero-de-la-paz-en-el-dia-del-periodista",
+          "etiqueta": { "es": "Cobertura del acto (AGN)", "en": "Coverage of the ceremony (AGN, in Spanish)" }
+        }
+      },
+      {
+        "titulo": { "es": "El precio de decir la verdad", "en": "The price of telling the truth" },
+        "ocasion": { "es": "Discurso inaugural, Central America Donors Forum", "en": "Opening keynote, Central America Donors Forum" },
+        "fecha": { "es": "1 de octubre de 2026", "en": "October 1, 2026" },
+        "encargo": {
+          "es": "Un público de donantes y cooperación internacional. El discurso tenía que pasar del testimonio personal a un patrón regional, y de ahí a cuatro peticiones concretas.",
+          "en": "An audience of donors and international cooperation agencies. The speech had to move from personal testimony to a regional pattern, and from there to four concrete requests."
+        },
+        "extracto": {
+          "es": [
+            "Pero no quiero hablar solo de mí, porque mi caso no es una excepción, es un patrón.",
+            "Primero, apoyo de largo plazo y flexible, porque la corrupción no trabaja por proyectos de doce meses y quienes la enfrentan tampoco deberían.",
+            "Hoy yo agregaría que cuando el dilema es entre el miedo y la verdad, tampoco hay dilema: la verdad es la única opción."
+          ],
+          "en": [
+            "But I do not want to speak only about myself, because my case is not an exception. It is a pattern.",
+            "First, long-term, flexible support, because corruption does not work in twelve-month projects, and those who confront it should not have to either.",
+            "Today I would add that when the dilemma is between fear and truth, there is no dilemma either: truth is the only option."
+          ]
+        },
+        "enlace": {
+          "href": "https://cadonorsforum.org/en/2026agenda/",
+          "etiqueta": { "es": "Agenda del foro (en inglés)", "en": "Forum agenda" }
+        }
+      }
+    ]
+  },
+  "trabajo": {
+    "titulo": { "es": "Otros trabajos", "en": "Other work" },
+    "lista": [
+      {
+        "titulo": { "es": "Reconocimientos internacionales a la libertad de prensa", "en": "International press freedom recognitions" },
+        "texto": {
+          "es": "Discursos, presentaciones y semblanzas para José Rubén Zamora en reconocimientos como el Premio Internacional de Periodismo Rey de España, Reporteros sin Fronteras (RSF) y la Clooney Foundation for Justice.",
+          "en": "Speeches, presentations and career briefs for José Rubén Zamora for recognitions including the King of Spain International Journalism Award, Reporters Without Borders (RSF) and the Clooney Foundation for Justice."
+        }
+      },
+      {
+        "titulo": { "es": "#ZamoraLibre / #FreeZamora", "en": "#FreeZamora / #ZamoraLibre" },
+        "texto": {
+          "es": "Briefs y one-pagers en español e inglés para organizaciones de derechos humanos y sociedad civil, entre ellas Amnistía Internacional y CIVICUS, con un mensaje coherente entre públicos y países.",
+          "en": "Briefs and one-pagers in English and Spanish for human rights and civil society organizations, including Amnesty International and CIVICUS, keeping the message consistent across audiences and countries."
+        },
+        "pieza": "zamoralibre",
+        "documento": {
+          "href": { "es": "/comunicacion/zamoralibre-one-pager-es.pdf", "en": "/comunicacion/freezamora-one-pager-en.pdf" },
+          "etiqueta": { "es": "Leer el one-pager (PDF)", "en": "Read the one-pager (PDF)" }
+        }
+      },
+      {
+        "titulo": { "es": "Asesoría a gerencias", "en": "Advising senior managers" },
+        "texto": {
+          "es": "Desde LabEtnográfico asesoro a gerentes de distintas áreas de un banco centroamericano en comunicación estratégica e interna.",
+          "en": "Through LabEtnográfico, I advise managers across departments at a Central American bank on strategic and internal communication."
+        }
+      },
+      {
+        "titulo": { "es": "Docencia", "en": "Teaching" },
+        "texto": {
+          "es": "Comunicación Estratégica (posgrado), Sociología de la Comunicación, y Comunicación y Tecnologías Emergentes, en la Universidad del Valle de Guatemala.",
+          "en": "Strategic Communication (graduate), Sociology of Communication, and Communication and Emerging Technologies, at Universidad del Valle de Guatemala."
+        }
+      }
+    ]
+  },
+  "columnas": {
+    "titulo": { "es": "En mi propia voz", "en": "In my own voice" },
+    "ids": {
+      "es": ["es/es-una-maraton", "es/capital-algoritmico", "es/red-de-cuentas-difusion", "en/privacy-self-management-in-a-click-happy-society"],
+      "en": ["en/privacy-self-management-in-a-click-happy-society", "en/account-network-first-34-hours", "es/es-una-maraton", "es/capital-algoritmico"]
+    },
+    "todas": { "es": "Ver todos los escritos", "en": "See all writings" }
+  }
+}
